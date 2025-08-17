@@ -1,0 +1,154 @@
+:root {
+    --color-bg: #f4f6f8;
+    --color-primary: #2c3e50;
+    --color-accent: #3498db;
+    --font-main: "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
+}
+
+.dashboard {
+    display: grid;
+    grid-template-areas:
+    "sidebar header"
+    "sidebar main"
+    "sidebar footer";
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: 70px 1fr 50px;
+    height: 100vh;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: var(--color-primary);
+    color: white;
+    padding: 1rem;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 0.5rem;
+    transition: background 0.3s;
+}
+
+.sidebar a:hover {
+    background: var(--color-accent);
+}
+
+.header {
+    grid-area: header;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 0 1rem;
+    background: white;
+    border-bottom: 1px solid #ccc;
+}
+.grafico-ventas img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.main {
+    grid-area: main;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.cards {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    background-color: #ff8a;
+}
+.producto-img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.table-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-section th,
+.table-section td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+
+
+.footer {
+    grid-area: footer;
+    background: #eee;
+    text-align: center;
+    padding: 1rem;
+}
+
+/*  Responsividad */
+@media (max-width: 768px) {
+.dashboard {
+    grid-template-areas:
+    "header"
+    "main"
+    "footer";
+    grid-template-columns: 1fr;
+    grid-template-rows: 70px 1fr 50px;
+}
+
+.sidebar {
+    display: none;
+}
+
+.cards {
+    flex-direction: column;
+}
+
+.table-section table {
+    font-size: 14px;
+    overflow-x: auto;
+    display: block;
+}
+
+.grafico-ventas img {
+    max-width: 100%;
+    height: auto;
+}
+}
+

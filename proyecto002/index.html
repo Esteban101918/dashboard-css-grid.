@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Administrativo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="dashboard">
+        <aside class="sidebar" role="navigation">
+            <h2>Gestión</h2>
+            <nav>
+                <ul>
+                    <li><a href="#">Inventario</a></li>
+                    <li><a href="#">Ventas</a></li>
+                    <li><a href="#">Usuarios</a></li>
+                </ul>
+            </nav>
+             <section class="grafico-ventas">
+                <h3>Resumen de Ventas</h3>
+                <img src="assets/ventas.png" alt="Gráfico de ventas recientes" class="grafico-ventas"/>
+            </section>
+        </aside>
+
+        <header class="header">
+            <h1>Panel Administrativo</h1>
+            <input type="search" placeholder="Buscar..." aria-label="Buscar" />
+        </header>
+
+        <main class="main" role="main">
+            <section class="cards">
+                <article class="card">📦 Productos: <strong>120</strong></article>
+                <article class="card">💰 Ventas Hoy: <strong>$3.200.000</strong></article>
+                <article class="card">👥 Usuarios: <strong>58</strong></article>
+            </section>
+
+            <section class="table-section">
+                <h2>Últimas Ventas</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>imagen</th>
+                            <th>Producto</th>
+                            <th>Cliente</th>
+                            <th>Fecha</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><img src="/assets/camisa.png" alt="camisa de mmujer" class="producto-img"></td>
+                            <td>Camisa</td>
+                            <td>Laura Gómez</td>
+                            <td>17/08/2025</td>
+                            <td>$80.000</td>
+                        </tr>
+                        <tr><td><img src="/assets/pantalones.png" alt="pantalon para hombre" class="producto-img"></td>
+                            <td>Pantalones</td>
+                            <td>Carlos Pérez</td>
+                            <td>17/08/2025</td>
+                            <td>$120.000</td>
+                        </tr>
+                        <tr>
+                            <td><img src="/assets/zapatos.png" alt="zapatos de mujer" class="producto-img"></td>
+                            <td>Zapatos</td>
+                            <td>María López</td>
+                            <td>17/08/2025</td>
+                            <td>$150.000</td>
+                        </tr>
+                        <tr>
+                            <td><img src="/assets/chaqueta.png" alt="chaqueta" class="producto-img"></td>
+                            <td>Chaqueta</td>
+                            <td>Juan Rodríguez</td>
+                            <td>17/08/2025</td>
+                            <td>$200.000</td>
+                        </tr>
+                        <tr>
+                            <td><img src="/assets/gorra.png" alt="gorra" class="producto-img"></td>
+                            <td>Gorra</td>
+                            <td>Elena Martínez</td>
+                            <td>17/08/2025</td>
+                            <td>$50.000</td>
+                        </tr>
+                        <tr>
+                            <td><img src="/assets/bufanda.png" alt="bufanda" class="producto-img"></td>
+                            <td>Bufanda</td>
+                            <td>Andrés Torres</td>
+                            <td>17/08/2025</td>
+                            <td>$30.000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>&copy; 2025 Dashboard UMB. Esteban Espitia.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
